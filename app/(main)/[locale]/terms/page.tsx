@@ -11,7 +11,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
     const { locale } = params;
     const isZh = locale === 'zh';
     const title = isZh ? '使用条款' : 'Terms of Service';
-    const description = isZh ? '查看 DeepSeek Model1 网站的使用条款页面。' : 'Read the Terms of Service page for the DeepSeek Model1 website.';
+    const description = isZh ? '下方保留的是 MakeBW 图片工具的历史条款。文中的服务范围和使用条件针对该工具，未说明 DeepSeek Model1 模型体验区的使用条件。' : 'The archived terms below describe the MakeBW image tools. They do not specify conditions for using the DeepSeek Model1 playground.';
     const canonical = '/'+locale+'/terms';
     return { title, description, openGraph: { title, description, url: canonical },
         alternates: { canonical, languages: { en: '/en/terms', zh: '/zh/terms', 'x-default': '/en/terms' } } };
@@ -45,7 +45,7 @@ export default async function TermsPage(props: { params: Promise<{ locale: strin
                         <div>
                             <h1 className="text-xl font-bold">{isZh ? '服务条款' : 'Terms of Service'}</h1>
                             <p className="text-sm text-muted-foreground">
-                                {isZh ? '最后更新：2025年1月' : 'Last updated: January 2025'}
+                                {isZh ? 'MakeBW 原文更新于 2025 年 1 月' : 'MakeBW document updated January 2025'}
                             </p>
                         </div>
                     </div>
@@ -55,6 +55,10 @@ export default async function TermsPage(props: { params: Promise<{ locale: strin
             {/* Main Content */}
             <div className="container px-4 md:px-6 py-16">
                 <div className="max-w-4xl mx-auto space-y-12">
+                    <aside role="note" className="rounded-xl border border-amber-500/60 bg-amber-500/10 p-5 leading-7">
+                        <h2 className="font-semibold">{isZh ? '适用范围' : 'Scope of this document'}</h2>
+                        <p className="mt-2">{isZh ? '下方保留的是 MakeBW 图片工具的历史条款。文中的服务范围和使用条件针对该工具，未说明 DeepSeek Model1 模型体验区的使用条件。' : 'The archived terms below describe the MakeBW image tools. They do not specify conditions for using the DeepSeek Model1 playground.'}</p>
+                    </aside>
                     {/* Hero */}
                     <div className="text-center space-y-6">
                         <div className="inline-flex items-center rounded-full px-4 py-2 text-sm bg-primary/10 text-primary">

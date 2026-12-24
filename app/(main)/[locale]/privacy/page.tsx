@@ -13,7 +13,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
     const { locale } = params;
     const isZh = locale === 'zh';
     const title = isZh ? '隐私政策' : 'Privacy Policy';
-    const description = isZh ? '查看 DeepSeek Model1 网站的隐私政策页面。' : 'Read the Privacy Policy page for the DeepSeek Model1 website.';
+    const description = isZh ? '下方的 MakeBW 隐私说明仅介绍图片工具。文中所说的本地处理指图片操作，未说明 DeepSeek Model1 如何处理或保存提示词。请勿在提示词中填写个人资料或密钥。' : 'The MakeBW notice below describes local image processing. It does not describe how the DeepSeek Model1 playground handles or retains prompts. Please keep personal details and API keys out of prompts.';
     const canonical = '/'+locale+'/privacy';
     return { title, description, openGraph: { title, description, url: canonical },
         alternates: { canonical, languages: { en: '/en/privacy', zh: '/zh/privacy', 'x-default': '/en/privacy' } } };
@@ -47,7 +47,7 @@ export default async function PrivacyPage(props: { params: Promise<{ locale: str
                         <div>
                             <h1 className="text-xl font-bold">{isZh ? '隐私政策' : 'Privacy Policy'}</h1>
                             <p className="text-sm text-muted-foreground">
-                                {isZh ? '最后更新：2025年1月' : 'Last updated: January 2025'}
+                                {isZh ? 'MakeBW 原文更新于 2025 年 1 月' : 'MakeBW document updated January 2025'}
                             </p>
                         </div>
                     </div>
@@ -57,6 +57,10 @@ export default async function PrivacyPage(props: { params: Promise<{ locale: str
             {/* Main Content */}
             <div className="container px-4 md:px-6 py-16">
                 <div className="max-w-4xl mx-auto space-y-12">
+                    <aside role="note" className="rounded-xl border border-amber-500/60 bg-amber-500/10 p-5 leading-7">
+                        <h2 className="font-semibold">{isZh ? '适用范围' : 'Scope of this document'}</h2>
+                        <p className="mt-2">{isZh ? '下方的 MakeBW 隐私说明仅介绍图片工具。文中所说的本地处理指图片操作，未说明 DeepSeek Model1 如何处理或保存提示词。请勿在提示词中填写个人资料或密钥。' : 'The MakeBW notice below describes local image processing. It does not describe how the DeepSeek Model1 playground handles or retains prompts. Please keep personal details and API keys out of prompts.'}</p>
+                    </aside>
                     {/* Hero - Key Privacy Feature */}
                     <div className="text-center space-y-6">
                         <div className="inline-flex items-center rounded-full px-4 py-2 text-sm bg-green-500/10 text-green-600 dark:text-green-400">
