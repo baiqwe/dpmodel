@@ -204,9 +204,9 @@ export function PricingSection({ locale }: PricingSectionProps) {
         <div className="w-full max-w-7xl mx-auto px-4 py-12">
             {/* Header */}
             <div className="text-center mb-12 space-y-4 animate-in fade-in slide-in-from-bottom-4 duration-700">
-                <h2 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
+                <h1 className="text-4xl font-extrabold tracking-tight sm:text-5xl">
                     {t('title')}
-                </h2>
+                </h1>
                 <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
                     {t('subtitle')}
                 </p>
