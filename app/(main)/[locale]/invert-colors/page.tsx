@@ -1,4 +1,3 @@
-import { getTranslations } from 'next-intl/server';
 import ImageEditor from '@/components/feature/image-editor';
 import { Sparkles, Eye, Palette, CheckCircle, Camera, Lightbulb } from 'lucide-react';
 import { BreadcrumbSchema, FAQSchema, HowToSchema } from '@/components/breadcrumb-schema';
@@ -9,19 +8,19 @@ export const runtime = 'edge';
 export async function generateMetadata(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
+
 
     const isZh = locale === 'zh';
-    const ogImage = 'https://makebw.com/web-app-manifest-512x512.png';
+    const ogImage = 'https://deepseekmodel1.cc/web-app-manifest-512x512.png';
 
     return {
-        title: t('invert_title'),
-        description: t('invert_desc'),
+        title: (isZh ? '图像反色' : 'Invert Image Colors'),
+        description: (isZh ? '图像反色工具与操作说明。' : 'Invert Image Colors tool and instructions.'),
         openGraph: {
-            title: t('invert_title'),
-            description: t('invert_desc'),
+            title: (isZh ? '图像反色' : 'Invert Image Colors'),
+            description: (isZh ? '图像反色工具与操作说明。' : 'Invert Image Colors tool and instructions.'),
             type: 'website',
-            url: `https://makebw.com/${locale}/invert-colors`,
+            url: `https://deepseekmodel1.cc/${locale}/invert-colors`,
             images: [
                 {
                     url: ogImage,
@@ -33,8 +32,8 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
         },
         twitter: {
             card: 'summary_large_image',
-            title: t('invert_title'),
-            description: t('invert_desc'),
+            title: (isZh ? '图像反色' : 'Invert Image Colors'),
+            description: (isZh ? '图像反色工具与操作说明。' : 'Invert Image Colors tool and instructions.'),
             images: [ogImage],
         },
         alternates: {
@@ -51,14 +50,13 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
 export default async function InvertColorsPage(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
 
     const isZh = locale === 'zh';
 
     // 面包屑
     const breadcrumbs = [
-        { name: isZh ? '首页' : 'Home', url: `https://makebw.com/${locale}` },
-        { name: isZh ? '反色工具' : 'Invert Colors', url: `https://makebw.com/${locale}/invert-colors` },
+        { name: isZh ? '首页' : 'Home', url: `https://deepseekmodel1.cc/${locale}` },
+        { name: isZh ? '反色工具' : 'Invert Colors', url: `https://deepseekmodel1.cc/${locale}/invert-colors` },
     ];
 
     // FAQ
@@ -103,10 +101,10 @@ export default async function InvertColorsPage(props: { params: Promise<{ locale
                 <div className="container px-4 md:px-6">
                     <div className="max-w-3xl mx-auto text-center space-y-4">
                         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                            {t('invert_title')}
+                            {isZh ? '图像反色' : 'Invert Image Colors'}
                         </h1>
                         <p className="text-xl text-muted-foreground">
-                            {t('invert_desc')}
+                            {isZh ? '图像反色工具与操作说明。' : 'Invert Image Colors tool and instructions.'}
                         </p>
                     </div>
                 </div>

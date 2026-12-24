@@ -157,19 +157,19 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
         return {};
     }
 
-    const t = await getTranslations({ locale, namespace: 'metadata' });
+
     const formatUpper = format.toUpperCase();
     const isZh = locale === 'zh';
-    const ogImage = 'https://makebw.com/web-app-manifest-512x512.png';
+    const ogImage = 'https://deepseekmodel1.cc/web-app-manifest-512x512.png';
 
     return {
-        title: t('format_title', { format: formatUpper }),
-        description: t('format_desc', { format: formatUpper }),
+        title: formatUpper + " " + (isZh ? '转黑白' : 'to Black and White'),
+        description: formatUpper + " " + (isZh ? '转黑白工具与操作说明。' : 'to Black and White tool and instructions.'),
         openGraph: {
-            title: t('format_title', { format: formatUpper }),
-            description: t('format_desc', { format: formatUpper }),
+            title: formatUpper + " " + (isZh ? '转黑白' : 'to Black and White'),
+            description: formatUpper + " " + (isZh ? '转黑白工具与操作说明。' : 'to Black and White tool and instructions.'),
             type: 'website',
-            url: `https://makebw.com/${locale}/${slug}`,
+            url: `https://deepseekmodel1.cc/${locale}/${slug}`,
             images: [
                 {
                     url: ogImage,
@@ -181,8 +181,8 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
         },
         twitter: {
             card: 'summary_large_image',
-            title: t('format_title', { format: formatUpper }),
-            description: t('format_desc', { format: formatUpper }),
+            title: formatUpper + " " + (isZh ? '转黑白' : 'to Black and White'),
+            description: formatUpper + " " + (isZh ? '转黑白工具与操作说明。' : 'to Black and White tool and instructions.'),
             images: [ogImage],
         },
         alternates: {
@@ -213,8 +213,8 @@ export default async function FormatToBWPage(props: { params: Promise<{ locale: 
 
     // 面包屑 - 使用 slug
     const breadcrumbs = [
-        { name: isZh ? '首页' : 'Home', url: `https://makebw.com/${locale}` },
-        { name: `${formatUpper} to B&W`, url: `https://makebw.com/${locale}/${slug}` },
+        { name: isZh ? '首页' : 'Home', url: `https://deepseekmodel1.cc/${locale}` },
+        { name: `${formatUpper} to B&W`, url: `https://deepseekmodel1.cc/${locale}/${slug}` },
     ];
 
     // FAQ

@@ -1,24 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:mobile="http://www.google.com/schemas/sitemap-mobile/1.0" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
-<url><loc>https://makebw.com/robots.txt</loc><lastmod>2026-01-12T15:34:38.493Z</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
-<url><loc>https://makebw.com/en/jpg-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/en/png-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/en/webp-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/en/heic-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/zh/jpg-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/zh/png-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/zh/webp-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/zh/heic-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-<url><loc>https://makebw.com/en/color-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/en/photo-to-coloring-page</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/en/invert-colors</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/en/privacy</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://makebw.com/en/terms</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://makebw.com/en/about</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/zh/color-to-black-and-white</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/zh/photo-to-coloring-page</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/zh/invert-colors</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-<url><loc>https://makebw.com/zh/privacy</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://makebw.com/zh/terms</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>monthly</changefreq><priority>0.5</priority></url>
-<url><loc>https://makebw.com/zh/about</loc><lastmod>2026-01-12T15:34:38.494Z</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://deepseekmodel1.cc/en</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en"/></url>
+<url><loc>https://deepseekmodel1.cc/en/pricing</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en/pricing"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh/pricing"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en/pricing"/></url>
+<url><loc>https://deepseekmodel1.cc/en/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en/about"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en/about"/></url>
+<url><loc>https://deepseekmodel1.cc/zh</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en"/></url>
+<url><loc>https://deepseekmodel1.cc/zh/pricing</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en/pricing"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh/pricing"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en/pricing"/></url>
+<url><loc>https://deepseekmodel1.cc/zh/about</loc><xhtml:link rel="alternate" hreflang="en" href="https://deepseekmodel1.cc/en/about"/><xhtml:link rel="alternate" hreflang="zh" href="https://deepseekmodel1.cc/zh/about"/><xhtml:link rel="alternate" hreflang="x-default" href="https://deepseekmodel1.cc/en/about"/></url>
 </urlset>

@@ -9,7 +9,7 @@ Disallow: /*/forgot-password
 Disallow: /*/create
 
 # Host
-Host: https://makebw.com
+Host: https://deepseekmodel1.cc
 
 # Sitemaps
-Sitemap: https://makebw.com/sitemap.xml
+Sitemap: https://deepseekmodel1.cc/sitemap.xml

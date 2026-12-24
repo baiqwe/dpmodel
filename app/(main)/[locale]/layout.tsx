@@ -26,7 +26,7 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
     const params = await props.params;
     const { locale } = params;
     const messages = await getMessages({ locale }) as any;
-    const siteUrl = process.env.NEXT_PUBLIC_APP_URL || siteConfig.url;
+    const siteUrl = siteConfig.url;
 
     return {
         // ✅ SEO Core

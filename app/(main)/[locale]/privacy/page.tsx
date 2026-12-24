@@ -12,44 +12,11 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
     const params = await props.params;
     const { locale } = params;
     const isZh = locale === 'zh';
-    const ogImage = 'https://makebw.com/web-app-manifest-512x512.png';
-    const title = isZh ? '隐私政策 - MakeBW.com' : 'Privacy Policy - MakeBW.com';
-    const description = isZh
-        ? 'MakeBW 的隐私政策。所有图片处理都在您的浏览器本地完成，从不上传到服务器。了解我们如何保护您的隐私。'
-        : 'MakeBW Privacy Policy. All image processing happens locally in your browser, never uploaded to servers. Learn how we protect your privacy.';
-
-    return {
-        title,
-        description,
-        openGraph: {
-            title,
-            description,
-            type: 'website',
-            url: `https://makebw.com/${locale}/privacy`,
-            images: [
-                {
-                    url: ogImage,
-                    width: 512,
-                    height: 512,
-                    alt: isZh ? 'MakeBW 隐私政策' : 'MakeBW Privacy Policy',
-                },
-            ],
-        },
-        twitter: {
-            card: 'summary_large_image',
-            title,
-            description,
-            images: [ogImage],
-        },
-        alternates: {
-            canonical: `/${locale}/privacy`,
-            languages: {
-                'en': '/en/privacy',
-                'zh': '/zh/privacy',
-                'x-default': '/en/privacy',
-            },
-        },
-    };
+    const title = isZh ? '隐私政策' : 'Privacy Policy';
+    const description = isZh ? '查看 DeepSeek Model1 网站的隐私政策页面。' : 'Read the Privacy Policy page for the DeepSeek Model1 website.';
+    const canonical = '/'+locale+'/privacy';
+    return { title, description, openGraph: { title, description, url: canonical },
+        alternates: { canonical, languages: { en: '/en/privacy', zh: '/zh/privacy', 'x-default': '/en/privacy' } } };
 }
 
 export default async function PrivacyPage(props: { params: Promise<{ locale: string }> }) {
@@ -59,8 +26,8 @@ export default async function PrivacyPage(props: { params: Promise<{ locale: str
     const localePrefix = `/${locale}`;
 
     const breadcrumbs = [
-        { name: isZh ? '首页' : 'Home', url: `https://makebw.com/${locale}` },
-        { name: isZh ? '隐私政策' : 'Privacy Policy', url: `https://makebw.com/${locale}/privacy` },
+        { name: isZh ? '首页' : 'Home', url: `https://deepseekmodel1.cc/${locale}` },
+        { name: isZh ? '隐私政策' : 'Privacy Policy', url: `https://deepseekmodel1.cc/${locale}/privacy` },
     ];
 
     return (

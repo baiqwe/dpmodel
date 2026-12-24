@@ -1,4 +1,3 @@
-import { getTranslations } from 'next-intl/server';
 import ImageEditor from '@/components/feature/image-editor';
 import { Printer, FileDown, DollarSign, CheckCircle, Camera, FileText } from 'lucide-react';
 import { BreadcrumbSchema, FAQSchema, HowToSchema } from '@/components/breadcrumb-schema';
@@ -10,19 +9,19 @@ export const runtime = 'edge';
 export async function generateMetadata(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
+
 
     const isZh = locale === 'zh';
-    const ogImage = 'https://makebw.com/web-app-manifest-512x512.png';
+    const ogImage = 'https://deepseekmodel1.cc/web-app-manifest-512x512.png';
 
     return {
-        title: t('color_to_bw_title'),
-        description: t('color_to_bw_desc'),
+        title: (isZh ? '彩色转黑白' : 'Color to Black and White'),
+        description: (isZh ? '彩色转黑白工具与操作说明。' : 'Color to Black and White tool and instructions.'),
         openGraph: {
-            title: t('color_to_bw_title'),
-            description: t('color_to_bw_desc'),
+            title: (isZh ? '彩色转黑白' : 'Color to Black and White'),
+            description: (isZh ? '彩色转黑白工具与操作说明。' : 'Color to Black and White tool and instructions.'),
             type: 'website',
-            url: `https://makebw.com/${locale}/color-to-black-and-white`,
+            url: `https://deepseekmodel1.cc/${locale}/color-to-black-and-white`,
             images: [
                 {
                     url: ogImage,
@@ -34,8 +33,8 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
         },
         twitter: {
             card: 'summary_large_image',
-            title: t('color_to_bw_title'),
-            description: t('color_to_bw_desc'),
+            title: (isZh ? '彩色转黑白' : 'Color to Black and White'),
+            description: (isZh ? '彩色转黑白工具与操作说明。' : 'Color to Black and White tool and instructions.'),
             images: [ogImage],
         },
         alternates: {
@@ -52,14 +51,13 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
 export default async function ColorToBWPage(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
 
     const isZh = locale === 'zh';
 
     // 面包屑
     const breadcrumbs = [
-        { name: isZh ? '首页' : 'Home', url: `https://makebw.com/${locale}` },
-        { name: isZh ? '彩色转黑白' : 'Color to Black & White', url: `https://makebw.com/${locale}/color-to-black-and-white` },
+        { name: isZh ? '首页' : 'Home', url: `https://deepseekmodel1.cc/${locale}` },
+        { name: isZh ? '彩色转黑白' : 'Color to Black & White', url: `https://deepseekmodel1.cc/${locale}/color-to-black-and-white` },
     ];
 
     // FAQ
@@ -105,10 +103,10 @@ export default async function ColorToBWPage(props: { params: Promise<{ locale: s
                 <div className="container px-4 md:px-6">
                     <div className="max-w-3xl mx-auto text-center space-y-4">
                         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                            {t('color_to_bw_title')}
+                            {isZh ? '彩色转黑白' : 'Color to Black and White'}
                         </h1>
                         <p className="text-xl text-muted-foreground">
-                            {t('color_to_bw_desc')}
+                            {isZh ? '彩色转黑白工具与操作说明。' : 'Color to Black and White tool and instructions.'}
                         </p>
                     </div>
                 </div>

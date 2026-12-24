@@ -1,4 +1,3 @@
-import { getTranslations } from 'next-intl/server';
 import ImageEditor from '@/components/feature/image-editor';
 import { Palette, Users, GraduationCap, CheckCircle } from 'lucide-react';
 import { BreadcrumbSchema, FAQSchema, HowToSchema } from '@/components/breadcrumb-schema';
@@ -9,19 +8,19 @@ export const runtime = 'edge';
 export async function generateMetadata(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
+
 
     const isZh = locale === 'zh';
-    const ogImage = 'https://makebw.com/web-app-manifest-512x512.png';
+    const ogImage = 'https://deepseekmodel1.cc/web-app-manifest-512x512.png';
 
     return {
-        title: t('coloring_title'),
-        description: t('coloring_desc'),
+        title: (isZh ? '照片转涂色页' : 'Photo to Coloring Page'),
+        description: (isZh ? '照片转涂色页工具与操作说明。' : 'Photo to Coloring Page tool and instructions.'),
         openGraph: {
-            title: t('coloring_title'),
-            description: t('coloring_desc'),
+            title: (isZh ? '照片转涂色页' : 'Photo to Coloring Page'),
+            description: (isZh ? '照片转涂色页工具与操作说明。' : 'Photo to Coloring Page tool and instructions.'),
             type: 'website',
-            url: `https://makebw.com/${locale}/photo-to-coloring-page`,
+            url: `https://deepseekmodel1.cc/${locale}/photo-to-coloring-page`,
             images: [
                 {
                     url: ogImage,
@@ -33,8 +32,8 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
         },
         twitter: {
             card: 'summary_large_image',
-            title: t('coloring_title'),
-            description: t('coloring_desc'),
+            title: (isZh ? '照片转涂色页' : 'Photo to Coloring Page'),
+            description: (isZh ? '照片转涂色页工具与操作说明。' : 'Photo to Coloring Page tool and instructions.'),
             images: [ogImage],
         },
         alternates: {
@@ -51,14 +50,13 @@ export async function generateMetadata(props: { params: Promise<{ locale: string
 export default async function ColoringPagePage(props: { params: Promise<{ locale: string }> }) {
     const params = await props.params;
     const { locale } = params;
-    const t = await getTranslations({ locale, namespace: 'pages' });
 
     const isZh = locale === 'zh';
 
     // 面包屑数据
     const breadcrumbs = [
-        { name: isZh ? '首页' : 'Home', url: `https://makebw.com/${locale}` },
-        { name: isZh ? '填色画生成器' : 'Coloring Page Generator', url: `https://makebw.com/${locale}/photo-to-coloring-page` },
+        { name: isZh ? '首页' : 'Home', url: `https://deepseekmodel1.cc/${locale}` },
+        { name: isZh ? '填色画生成器' : 'Coloring Page Generator', url: `https://deepseekmodel1.cc/${locale}/photo-to-coloring-page` },
     ];
 
     // FAQ 数据
@@ -103,10 +101,10 @@ export default async function ColoringPagePage(props: { params: Promise<{ locale
                 <div className="container px-4 md:px-6">
                     <div className="max-w-3xl mx-auto text-center space-y-4">
                         <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-                            {t('coloring_title')}
+                            {isZh ? '照片转涂色页' : 'Photo to Coloring Page'}
                         </h1>
                         <p className="text-xl text-muted-foreground">
-                            {t('coloring_desc')}
+                            {isZh ? '照片转涂色页工具与操作说明。' : 'Photo to Coloring Page tool and instructions.'}
                         </p>
                     </div>
                 </div>

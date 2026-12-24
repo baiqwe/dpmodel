@@ -4,8 +4,8 @@
 export const siteConfig = {
   // === 品牌标识 ===
   name: "DeepSeek Model1",                    // 网站名称
-  domain: "deepseekmodel1.com",               // 主域名（不含 https://）
-  url: "https://deepseekmodel1.com",          // 完整 URL
+  domain: "deepseekmodel1.cc",               // 主域名（不含 https://）
+  url: "https://deepseekmodel1.cc",          // 完整 URL
   author: "DeepSeek Team",                    // 作者
   supportEmail: "support@deepseekmodel1.com", // 联系邮箱
 
